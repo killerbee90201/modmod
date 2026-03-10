@@ -1,0 +1,31 @@
+ToadStool Cap (DONE)
+ToadStool (DONE)
+Mush Skin (DONE)
+Mushroom Spore (DONE)
+MushCap (DONE)
+MushLight (DONE)
+Scarecrow (DONE)
+Canary (DONE)
+DragonFly Furnace (DONE)
+
+Diff
+Toadstool Cap has no hitbox
+Toadstool HP 7500, Less tree 4
+Scaled Furnace do not have destroy button, it destroy its content when you close the inventory
+
+Customize
+ToadStool HP
+Tree Amount
+Toadstool Freezable (If frozen, makes his sporebomb attack bugged)
+
+Known Bug
+The sporebomb become invisible when the toadstool is frozen at least once
+Missing animation of mushtree blooming
+
+DLC Diff 
+DS
+No Canary And Electric blowdart
+Blooming of Mushtree does not depend on season, it only depend on the time of the day
+No damage absortion based on his level (number of trees)
+Different Recipe for Mushroom Light because no bucket of poop
+Electric blow dart are not electric, they deal 120 damage
